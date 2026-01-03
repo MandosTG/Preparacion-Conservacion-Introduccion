@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Nutriólogo: Guardián del Proceso Alimentario</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap');
+    
+    .section-card {
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .section-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+    
+    .section-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+    
+    .section-content.active {
+      max-height: 2000px;
+    }
+    
+    .icon-rotate {
+      transition: transform 0.3s ease;
+    }
+    
+    .icon-rotate.active {
+      transform: rotate(180deg);
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.6s ease-in;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div class="w-full h-full overflow-auto" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+   <div class="max-w-5xl mx-auto px-6 py-12"><!-- Header -->
+    <header class="text-center mb-12 fade-in">
+     <div class="inline-block bg-white bg-opacity-20 backdrop-blur-sm rounded-full px-6 py-2 mb-6"><span class="text-white text-sm font-semibold">✨ Bienvenidos al Laboratorio</span>
+     </div>
+     <h1 id="main-title" class="text-5xl font-bold text-white mb-4" style="font-family: 'Playfair Display', serif;">El Nutriólogo: El Puente Sagrado entre la Ciencia y el Plato</h1>
+     <p id="subtitle" class="text-xl text-white text-opacity-90" style="font-family: 'Inter', sans-serif;">Guardián del Proceso Alimentario</p>
+    </header><!-- Intro Card -->
+    <div class="bg-white rounded-2xl shadow-xl p-8 mb-8 fade-in">
+     <p id="intro-text" class="text-lg leading-relaxed text-gray-700" style="font-family: 'Inter', sans-serif;">A menudo se piensa que el nutriólogo solo cuenta calorías. Pero la realidad es mucho más poderosa: <strong>Ustedes son el vínculo vital entre las personas y lo que llevan a su boca</strong>. La comida es el contacto más íntimo que el ser humano tiene con el mundo exterior; literalmente, metemos el mundo dentro de nuestro cuerpo. Y ustedes son los guardianes de ese proceso.</p>
+    </div><!-- Section 1: La Pregunta Definitoria -->
+    <div class="section-card bg-white rounded-2xl shadow-lg mb-6 overflow-hidden">
+     <div class="p-6 flex items-center justify-between" onclick="toggleSection('section1')">
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-2xl">
+        ❓
+       </div>
+       <h2 class="text-2xl font-bold text-gray-800" style="font-family: 'Playfair Display', serif;">1. La Pregunta que Definirá su Carrera</h2>
+      </div>
+      <svg id="icon-section1" class="icon-rotate w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+     </div>
+     <div id="content-section1" class="section-content">
+      <div class="px-6 pb-6">
+       <div class="bg-purple-50 rounded-xl p-6 mb-4">
+        <p class="text-gray-700 leading-relaxed mb-4">Allá afuera, la gente está confundida. Hay un <strong>exceso de información y un déficit de conocimiento</strong>. Sus futuros pacientes no les van a preguntar por el ciclo de Krebs; les van a poner un producto frente a la cara y les van a preguntar:</p>
+        <div class="bg-white rounded-lg p-4 border-l-4 border-purple-600">
+         <p class="text-xl font-semibold text-purple-800 italic">"¿Me como esto o no? ¿Es bueno o es malo?"</p>
+        </div>
+       </div>
+       <p class="text-gray-700 leading-relaxed">Si ustedes no conocen la <strong>tecnología de alimentos</strong>, su respuesta será vacía. No pueden decirle a alguien "no comas embutidos" si no entienden qué es una emulsión cárnica o qué papel juega el nitrito en la conservación. No pueden recomendar "comer más vegetales" si no saben explicarle a una madre cómo blanquearlos para que conserven sus vitaminas.</p>
+      </div>
+     </div>
+    </div><!-- Section 2: El Vínculo -->
+    <div class="section-card bg-white rounded-2xl shadow-lg mb-6 overflow-hidden">
+     <div class="p-6 flex items-center justify-between" onclick="toggleSection('section2')">
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center text-2xl">
+        🔗
+       </div>
+       <h2 class="text-2xl font-bold text-gray-800" style="font-family: 'Playfair Display', serif;">2. Ejemplos de su Rol como "El Vínculo"</h2>
+      </div>
+      <svg id="icon-section2" class="icon-rotate w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+     </div>
+     <div id="content-section2" class="section-content">
+      <div class="px-6 pb-6 space-y-6"><!-- Caso 1: Pan -->
+       <div class="bg-gradient-to-r from-amber-50 to-orange-50 rounded-xl p-6 border-l-4 border-amber-500">
+        <div class="flex items-start gap-3 mb-3"><span class="text-3xl">🍞</span>
+         <h3 class="text-xl font-bold text-gray-800">El Dilema de los Ultraprocesados: El Caso del Pan</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-3"><em>"Licenciado, el pan artesanal es muy caro y se llena de hongo en tres días, mejor compro el del súper que dura un mes".</em></p>
+        <p class="text-gray-700 leading-relaxed">Como expertos, ustedes deben <strong>analizar el etiquetado</strong> y explicar qué aditivos tiene uno y qué procesos de fermentación tiene el otro. Ustedes deciden si ese conservador es un aliado de la seguridad alimentaria o un enemigo de la microbiota del paciente.</p>
+        <div class="mt-3"><span class="pill bg-amber-200 text-amber-800">Laboratorio 7: Etiquetado</span> <span class="pill bg-amber-200 text-amber-800">Unidad 3: Conservación</span>
+        </div>
+       </div><!-- Caso 2: Mermeladas -->
+       <div class="bg-gradient-to-r from-pink-50 to-rose-50 rounded-xl p-6 border-l-4 border-rose-500">
+        <div class="flex items-start gap-3 mb-3"><span class="text-3xl">🍓</span>
+         <h3 class="text-xl font-bold text-gray-800">La Fobia a las Conservas</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-3"><em>"¿Las mermeladas tienen puro químico?"</em></p>
+        <p class="text-gray-700 leading-relaxed">Ustedes, que habrán hecho mermelada en el laboratorio, podrán explicar técnicamente cómo el <strong>azúcar y el control de la actividad de agua (aᵥᵥ)</strong> conservan la fruta sin necesidad de "químicos raros". Ustedes le devuelven la confianza a la comida natural.</p>
+        <div class="mt-3"><span class="pill bg-rose-200 text-rose-800">Laboratorio 4: Mermelada</span>
+        </div>
+       </div><!-- Caso 3: Cocina Económica -->
+       <div class="bg-gradient-to-r from-emerald-50 to-green-50 rounded-xl p-6 border-l-4 border-emerald-500">
+        <div class="flex items-start gap-3 mb-3"><span class="text-3xl">👨‍🍳</span>
+         <h3 class="text-xl font-bold text-gray-800">La Seguridad en la Cocina Económica</h3>
+        </div>
+        <p class="text-gray-700 leading-relaxed mb-3">Una madre con bajo presupuesto les preguntará cómo hacer que su comida rinda más.</p>
+        <p class="text-gray-700 leading-relaxed">Ustedes no solo darán una receta; hablarán de <strong>pesos y medidas</strong> para evitar el desperdicio y de <strong>técnicas de cocción</strong> para que la carne no pierda el 40% de su volumen por un mal manejo del calor.</p>
+        <div class="mt-3"><span class="pill bg-emerald-200 text-emerald-800">Unidad 1: Pesos y Medidas</span> <span class="pill bg-emerald-200 text-emerald-800">Unidad 2: Técnicas de Cocción</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Section 3: La Autoridad -->
+    <div class="section-card bg-white rounded-2xl shadow-lg mb-6 overflow-hidden">
+     <div class="p-6 flex items-center justify-between" onclick="toggleSection('section3')">
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-2xl">
+        🎓
+       </div>
+       <h2 class="text-2xl font-bold text-gray-800" style="font-family: 'Playfair Display', serif;">3. La Autoridad Nace del Saber "Cómo"</h2>
+      </div>
+      <svg id="icon-section3" class="icon-rotate w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+     </div>
+     <div id="content-section3" class="section-content">
+      <div class="px-6 pb-6">
+       <p class="text-gray-700 leading-relaxed mb-4">La gente les va a creer <strong>no por el título en la pared</strong>, sino porque ustedes saben cómo se transforma el alimento.</p>
+       <div class="bg-blue-50 rounded-xl p-6">
+        <p class="text-gray-700 leading-relaxed mb-3">Cuando una persona les pregunte: <em>"¿Por qué mi hijo se enfermó si la comida era nutritiva?"</em></p>
+        <p class="text-gray-700 leading-relaxed">Ustedes tendrán la capacidad de <strong>rastrear la higiene de las instalaciones</strong> y detectar un error en la cadena de frío o una contaminación cruzada que el ojo común no ve.</p>
+        <div class="mt-3"><span class="pill bg-blue-200 text-blue-800">Unidad 1: Higiene de Instalaciones</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- Section 4: Bienvenidos -->
+    <div class="section-card bg-white rounded-2xl shadow-lg mb-6 overflow-hidden">
+     <div class="p-6 flex items-center justify-between" onclick="toggleSection('section4')">
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-2xl">
+        🔬
+       </div>
+       <h2 class="text-2xl font-bold text-gray-800" style="font-family: 'Playfair Display', serif;">4. Bienvenidos al Laboratorio</h2>
+      </div>
+      <svg id="icon-section4" class="icon-rotate w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+     </div>
+     <div id="content-section4" class="section-content">
+      <div class="px-6 pb-6">
+       <div class="bg-gradient-to-r from-teal-50 to-cyan-50 rounded-xl p-6 mb-4">
+        <p class="text-gray-700 leading-relaxed mb-4">En este curso de <strong>Preparación y Conservación de Alimentos</strong>, vamos a construir ese puente. Vamos a entender que la nutrición no ocurre en el papel, ocurre:</p>
+        <div class="grid grid-cols-2 gap-3 mb-4">
+         <div class="bg-white rounded-lg p-3 text-center"><span class="text-2xl block mb-1">🍳</span> <span class="text-sm font-semibold text-gray-700">En la cocina</span>
+         </div>
+         <div class="bg-white rounded-lg p-3 text-center"><span class="text-2xl block mb-1">🥘</span> <span class="text-sm font-semibold text-gray-700">En la olla</span>
+         </div>
+         <div class="bg-white rounded-lg p-3 text-center"><span class="text-2xl block mb-1">🫙</span> <span class="text-sm font-semibold text-gray-700">En el frasco</span>
+         </div>
+         <div class="bg-white rounded-lg p-3 text-center"><span class="text-2xl block mb-1">🔪</span> <span class="text-sm font-semibold text-gray-700">En la tabla</span>
+         </div>
+        </div>
+       </div>
+       <div class="bg-purple-100 rounded-xl p-6 border-2 border-purple-300">
+        <p id="footer-message" class="text-lg font-semibold text-purple-900 leading-relaxed">Como Ingeniero, les prometo que si dominan estos procesos, dejarán de ser "alguien que da dietas" para convertirse en <strong>la autoridad a la que todos consultan antes de dar el primer bocado</strong>.</p>
+       </div>
+      </div>
+     </div>
+    </div><!-- Footer -->
+    <footer class="text-center mt-12 text-white text-opacity-80 text-sm">
+     <p>Preparación y Conservación de Alimentos • Carrera de Nutrición</p>
+    </footer>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      main_title: "El Nutriólogo: El Puente Sagrado entre la Ciencia y el Plato",
+      subtitle: "Guardián del Proceso Alimentario",
+      intro_text: "A menudo se piensa que el nutriólogo solo cuenta calorías. Pero la realidad es mucho más poderosa: Ustedes son el vínculo vital entre las personas y lo que llevan a su boca. La comida es el contacto más íntimo que el ser humano tiene con el mundo exterior; literalmente, metemos el mundo dentro de nuestro cuerpo. Y ustedes son los guardianes de ese proceso.",
+      footer_message: "Como Ingeniero, les prometo que si dominan estos procesos, dejarán de ser \"alguien que da dietas\" para convertirse en la autoridad a la que todos consultan antes de dar el primer bocado.",
+      background_color: "#667eea",
+      card_color: "#ffffff",
+      text_color: "#374151",
+      primary_action_color: "#7c3aed",
+      accent_color: "#10b981",
+      font_family: "Inter",
+      font_size: 16
+    };
+
+    function toggleSection(sectionId) {
+      const content = document.getElementById(`content-${sectionId}`);
+      const icon = document.getElementById(`icon-${sectionId}`);
+      
+      content.classList.toggle('active');
+      icon.classList.toggle('active');
+    }
+
+    async function onConfigChange(config) {
+      const mainTitle = config.main_title || defaultConfig.main_title;
+      const subtitle = config.subtitle || defaultConfig.subtitle;
+      const introText = config.intro_text || defaultConfig.intro_text;
+      const footerMessage = config.footer_message || defaultConfig.footer_message;
+      const customFont = config.font_family || defaultConfig.font_family;
+      const baseSize = config.font_size || defaultConfig.font_size;
+      const baseFontStack = 'system-ui, -apple-system, sans-serif';
+
+      document.getElementById('main-title').textContent = mainTitle;
+      document.getElementById('subtitle').textContent = subtitle;
+      document.getElementById('intro-text').innerHTML = introText;
+      document.getElementById('footer-message').innerHTML = footerMessage;
+
+      document.getElementById('main-title').style.fontSize = `${baseSize * 2}px`;
+      document.getElementById('subtitle').style.fontSize = `${baseSize * 1.25}px`;
+      document.getElementById('intro-text').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('footer-message').style.fontSize = `${baseSize * 1.125}px`;
+
+      document.getElementById('main-title').style.fontFamily = `${customFont}, 'Playfair Display', ${baseFontStack}`;
+      document.getElementById('subtitle').style.fontFamily = `${customFont}, ${baseFontStack}`;
+      document.getElementById('intro-text').style.fontFamily = `${customFont}, ${baseFontStack}`;
+      document.getElementById('footer-message').style.fontFamily = `${customFont}, ${baseFontStack}`;
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => config.card_color || defaultConfig.card_color,
+              set: (value) => {
+                config.card_color = value;
+                window.elementSdk.setConfig({ card_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.primary_action_color || defaultConfig.primary_action_color,
+              set: (value) => {
+                config.primary_action_color = value;
+                window.elementSdk.setConfig({ primary_action_color: value });
+              }
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (value) => {
+                config.accent_color = value;
+                window.elementSdk.setConfig({ accent_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => {
+              config.font_family = value;
+              window.elementSdk.setConfig({ font_family: value });
+            }
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => {
+              config.font_size = value;
+              window.elementSdk.setConfig({ font_size: value });
+            }
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["main_title", config.main_title || defaultConfig.main_title],
+          ["subtitle", config.subtitle || defaultConfig.subtitle],
+          ["intro_text", config.intro_text || defaultConfig.intro_text],
+          ["footer_message", config.footer_message || defaultConfig.footer_message]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b86212b977c2b3d',t:'MTc2NzQ4MTQwNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
